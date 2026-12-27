@@ -54,3 +54,7 @@ Arquivos gerados em `outputs/`:
 - `pearson_test.txt` — resultado do teste de Pearson;
 - `student_grades_scatter.png` — dispersão com reta de tendência;
 - `student_grades_corrplot.png` — corrplot.
+
+## Licença
+
+Código sob a [licença MIT](LICENSE). Dados, enunciados e outros materiais de terceiros seguem os termos de origem.
